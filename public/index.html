@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf9f6">
+  <title>Folio — Escrow Starter Kit</title>
+  <link rel="icon" href="/sol.svg">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/shop.js" defer></script>
+</head>
+<body>
+  <header><div class="shell bar">
+    <a href="/" class="logo" aria-label="Folio home">
+      <svg viewBox="0 0 36 36" aria-hidden="true"><path fill="currentColor" d="M1 5h10v28H1zm12 0h10l-1 28H12zm12-2 10-2-2 28-10 2z"/></svg>Folio
+    </a>
+    <nav aria-label="Shop"><a href="/" id="shop">Collection</a><a href="/?orders" id="history">My orders <span id="count"></span></a></nav>
+    <button id="mode" aria-label="How this shop works" disabled>Connecting…</button>
+  </div></header>
+  <main class="shell" id="content"><p role="status">Opening the shop…</p></main>
+  <footer class="shell">
+    <a href="https://universal-escrow.xyz/docs/quickstart">Universal Escrow Starter Kit ↗</a>
+    <a href="https://github.com/spektr08/escrow-starter-kit">View source ↗</a>
+  </footer>
+  <dialog id="panel" aria-labelledby="title">
+    <button class="close" aria-label="Close" type="button">×</button>
+    <div id="detail"></div>
+    <p role="alert" id="error"></p>
+  </dialog>
+</body>
+</html>

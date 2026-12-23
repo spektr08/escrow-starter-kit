@@ -1,0 +1,9 @@
+**
+!package.json
+!server.mjs
+!escrow.mjs
+!public/
+!public/*.css
+!public/*.js
+!public/*.html
+!public/*.svg
