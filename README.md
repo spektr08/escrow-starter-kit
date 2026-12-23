@@ -4,7 +4,7 @@
 follow payment, release or refund in **My orders**. It starts in simulation mode
 with no wallet, credentials, external API or installation step. Nothing ships.
 
-[![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/new)
+[![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/deploy/mGL-9S)
 
 [Run locally](#run-locally) · [Railway setup](#deploy-on-railway) · [Connect testnet](#connect-base-sepolia) · [Integration guide](https://universal-escrow.xyz/docs/quickstart)
 
@@ -33,9 +33,9 @@ docker run --rm -p 127.0.0.1:3030:3030 -v folio-data:/app/data folio
 
 ## Deploy on Railway
 
-1. [Fork this standalone store](https://github.com/spektr08/escrow-starter-kit/fork).
-2. Use **Deploy on Railway** above to open a new project. Choose **Deploy from GitHub repo** and select your fork. Railway builds the Dockerfile at the repository root. Check the usage cost before deploying.
-3. Under **Settings → Networking**, generate a public domain. Leave the shop variables empty for a demo. Visit the domain and try a payment.
+1. Click **Deploy on Railway** above, choose **Deploy Now**, then select your Railway project. The template uses the public starter repository and sets the HTTP port and health check for you.
+2. Review the project and usage cost, then select **Deploy**. Simulation needs no wallet, key or other input.
+3. Open the generated HTTPS domain and try an order. To customize the source, [fork this store](https://github.com/spektr08/escrow-starter-kit/fork) and connect your fork instead.
 4. Before connecting testnet, attach a writable volume at `/app/data` to keep orders across deployments. Use one replica. A fresh volume may require `RAILWAY_RUN_UID=0` to initialize its permissions. The container drops to the node user before serving requests.
 
 The health check is `GET /health`. Railway provides the port and public domain.
